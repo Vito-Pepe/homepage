@@ -20,6 +20,7 @@ const APPS = [
   { name: "LogoApp", desc: "Giochi logopedici per fonema, struttura e posizione", icon: "🐢", tsHost: "logoapp" },
   { name: "LogoApp collaudo", desc: "Prove delle modifiche di LogoApp prima di portarle nella versione vera", icon: "🧪", tsHost: "logoapp-collaudo" },
   { name: "Albero di Natale", desc: "Decoriamo l'albero con i simboli della CAA", icon: "🎄", tsHost: "natale" },
+  { name: "Appartamento", desc: "La casa in 3D: ci si cammina dentro o la si guarda dall'alto", icon: "🏠", lanPort: 8098, tsHost: "appartamento" },
   { name: "Guardiano", desc: "Stato delle app e dei container del Pi, con log e pulsanti", icon: "🛡️", tsHost: "guardiano" },
 ];
 
